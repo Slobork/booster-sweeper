@@ -2,10 +2,10 @@
 
 Contributors: MaxPressy
 Tags: speed, performance, pagespeed, dequeue, assets
-Tested up to: 6.8
-Stable tag: 1.0.8
+Stable tag: 1.0.9
+Tested up to: 7.2
 Requires at least: 6.7
-Requires PHP: 7.4
+Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,11 @@ After activating the plugin, in your WordPress Dashboard find the section "Boost
 
 
 == Changelog ==
+= 1.0.9 - 2026-12-11 =
+* Redirect to plugin settings page on the plugin activation
+* Minimum PHP version set to 8.0
+* Small code cleaning and commenting
+
 = 1.0.8 - 2025-04-05 =
 * Fix: With upcoming WP 6.8 Notice: Function _load_textdomain_just_in_time was called incorrectly
 
